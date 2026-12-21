@@ -1,0 +1,610 @@
+{
+  "title": "Chemistry — Chemical Equilibrium",
+  "chapter": "Chemical Equilibrium",
+  "subject": "Chemistry",
+  "minutes": 50,
+  "from": "21 Dec 2026, 12:00 AM",
+  "to": "31 Jan 2027, 11:59 PM",
+  "questions": [
+    {
+      "q": "At chemical equilibrium, which statement is correct?",
+      "options": [
+        "Forward and reverse rates are equal",
+        "Forward and reverse reactions stop",
+        "Concentrations of reactants and products are equal",
+        "Only the forward reaction continues"
+      ],
+      "answer": 0,
+      "points": 1,
+      "explanation": "At equilibrium both reactions continue at equal rates, so concentrations remain constant."
+    },
+    {
+      "q": "For the reaction N2(g) + 3H2(g) ⇌ 2NH3(g), the expression for Kc is:",
+      "options": [
+        "[N2][H2]^3 / [NH3]^2",
+        "[NH3] / ([N2][H2])",
+        "2[NH3] / ([N2] + 3[H2])",
+        "[NH3]^2 / ([N2][H2]^3)"
+      ],
+      "answer": 3,
+      "points": 1,
+      "explanation": "Kc = products raised to their coefficients divided by reactants raised to theirs."
+    },
+    {
+      "q": "The relation between Kp and Kc is:",
+      "options": [
+        "Kp = Kc/(RT)^Δn",
+        "Kp = Kc + RT",
+        "Kp = Kc(RT)^Δn",
+        "Kp = Kc × Δn"
+      ],
+      "answer": 2,
+      "points": 1,
+      "explanation": "Kp = Kc(RT)^Δn, where Δn is change in moles of gas."
+    },
+    {
+      "q": "Increasing pressure on the equilibrium N2(g) + 3H2(g) ⇌ 2NH3(g) will shift it:",
+      "options": [
+        "To the right",
+        "To the left",
+        "No effect",
+        "First left then right"
+      ],
+      "answer": 0,
+      "points": 1,
+      "explanation": "Higher pressure favours the side with fewer gas moles: 2 moles of NH3 instead of 4."
+    },
+    {
+      "q": "For an exothermic reaction, increasing temperature will:",
+      "options": [
+        "Increase Kc",
+        "Not affect Kc",
+        "Stop the reaction",
+        "Decrease Kc"
+      ],
+      "answer": 3,
+      "points": 1,
+      "explanation": "Heat is a product in an exothermic reaction, so raising temperature shifts equilibrium left and Kc decreases."
+    },
+    {
+      "q": "A catalyst added to a system at equilibrium will:",
+      "options": [
+        "Shift equilibrium to the right",
+        "Increase the value of Kc",
+        "Help equilibrium reach faster without changing Kc",
+        "Increase product concentration permanently"
+      ],
+      "answer": 2,
+      "points": 1,
+      "explanation": "A catalyst speeds up both forward and reverse reactions equally; Kc and position stay unchanged."
+    },
+    {
+      "q": "If Qc is greater than Kc, the reaction will proceed:",
+      "options": [
+        "In the forward direction",
+        "It is already at equilibrium",
+        "In the reverse direction",
+        "It stops completely"
+      ],
+      "answer": 2,
+      "points": 1,
+      "explanation": "Qc > Kc means too much product, so the net reaction goes in reverse until Qc = Kc."
+    },
+    {
+      "q": "The value of Kc depends upon:",
+      "options": [
+        "Initial concentrations",
+        "Temperature",
+        "Pressure",
+        "Catalyst"
+      ],
+      "answer": 1,
+      "points": 1,
+      "explanation": "Kc changes only with temperature."
+    },
+    {
+      "q": "In the Haber process, the conditions used industrially are approximately:",
+      "options": [
+        "1 atm, 25°C, no catalyst",
+        "200 atm, 450°C, iron catalyst",
+        "500 atm, 1000°C, nickel catalyst",
+        "10 atm, 100°C, platinum catalyst"
+      ],
+      "answer": 1,
+      "points": 1,
+      "explanation": "About 200 atm and 450°C with an iron catalyst give a good yield at a reasonable rate."
+    },
+    {
+      "q": "In the Contact process for H2SO4, the catalyst used is:",
+      "options": [
+        "Iron",
+        "Nickel",
+        "Vanadium(V) oxide, V2O5",
+        "Platinum"
+      ],
+      "answer": 2,
+      "points": 1,
+      "explanation": "2SO2 + O2 ⇌ 2SO3 is catalysed by V2O5 at about 450°C."
+    },
+    {
+      "q": "For AgCl(s) ⇌ Ag+(aq) + Cl-(aq), Ksp is equal to:",
+      "options": [
+        "[AgCl] / ([Ag+][Cl-])",
+        "[Ag+] + [Cl-]",
+        "[Ag+][Cl-] / [AgCl]",
+        "[Ag+][Cl-]"
+      ],
+      "answer": 3,
+      "points": 1,
+      "explanation": "Ksp = [Ag+][Cl-]; the solid is not included in the expression."
+    },
+    {
+      "q": "Adding NaCl to a saturated solution of AgCl will:",
+      "options": [
+        "Increase solubility of AgCl",
+        "Decrease solubility of AgCl",
+        "Not affect solubility",
+        "Dissolve all AgCl"
+      ],
+      "answer": 1,
+      "points": 1,
+      "explanation": "Extra Cl- (common ion) shifts equilibrium left, so less AgCl dissolves."
+    },
+    {
+      "q": "A buffer solution is made by mixing:",
+      "options": [
+        "A strong acid and its salt",
+        "A strong acid and a strong base",
+        "Two strong acids",
+        "A weak acid and its salt with a strong base"
+      ],
+      "answer": 3,
+      "points": 1,
+      "explanation": "Example: acetic acid + sodium acetate resists pH change."
+    },
+    {
+      "q": "The Henderson-Hasselbalch equation is:",
+      "options": [
+        "pH = pKa - log([salt]/[acid])",
+        "pH = -log[Ka]",
+        "pH = 14 - pKa",
+        "pH = pKa + log([salt]/[acid])"
+      ],
+      "answer": 3,
+      "points": 1,
+      "explanation": "pH = pKa + log([conjugate base]/[weak acid])."
+    },
+    {
+      "q": "The pH of a 0.001 M HCl solution is:",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "11"
+      ],
+      "answer": 2,
+      "points": 1,
+      "explanation": "pH = -log(10^-3) = 3."
+    },
+    {
+      "q": "At 25°C, the value of Kw is:",
+      "options": [
+        "1 × 10^-14",
+        "1 × 10^-7",
+        "1 × 10^14",
+        "14"
+      ],
+      "answer": 0,
+      "points": 1,
+      "explanation": "Kw = [H+][OH-] = 1.0 × 10^-14 at 25°C."
+    },
+    {
+      "q": "For a weak acid, increasing dilution will:",
+      "options": [
+        "Decrease degree of dissociation",
+        "Not affect dissociation",
+        "Make it a strong acid",
+        "Increase degree of dissociation"
+      ],
+      "answer": 3,
+      "points": 1,
+      "explanation": "Dilution shifts dissociation equilibrium forward (Ostwald's dilution law)."
+    },
+    {
+      "q": "If Kc is very large (much greater than 1), it means:",
+      "options": [
+        "Reactants predominate at equilibrium",
+        "Products predominate at equilibrium",
+        "Reaction does not occur",
+        "Equilibrium is never reached"
+      ],
+      "answer": 1,
+      "points": 1,
+      "explanation": "A large Kc means the equilibrium lies far to the right."
+    },
+    {
+      "q": "For CaCO3(s) ⇌ CaO(s) + CO2(g), Kc is equal to:",
+      "options": [
+        "[CaO][CO2]/[CaCO3]",
+        "1/[CO2]",
+        "[CO2]",
+        "[CaO]/[CaCO3]"
+      ],
+      "answer": 2,
+      "points": 1,
+      "explanation": "Solids are omitted from the equilibrium expression, so Kc = [CO2]."
+    },
+    {
+      "q": "Adding more reactant to a system at equilibrium will:",
+      "options": [
+        "Shift equilibrium to the right",
+        "Shift equilibrium to the left",
+        "Decrease Kc",
+        "Stop the reverse reaction"
+      ],
+      "answer": 0,
+      "points": 1,
+      "explanation": "The system consumes the added reactant by shifting towards products."
+    },
+    {
+      "q": "Which condition is necessary for a chemical equilibrium to be established?",
+      "options": [
+        "The system must be open",
+        "The temperature must be very high",
+        "A catalyst must be present",
+        "The system must be closed"
+      ],
+      "answer": 3,
+      "points": 1,
+      "explanation": "In an open system, products escape and equilibrium cannot be reached."
+    },
+    {
+      "q": "Which statement about chemical equilibrium is true?",
+      "options": [
+        "The same equilibrium can be reached from either direction",
+        "Equilibrium means the reaction has stopped",
+        "A catalyst changes the equilibrium constant",
+        "Concentrations of reactants and products are equal at equilibrium"
+      ],
+      "answer": 0,
+      "points": 1,
+      "explanation": "Starting from reactants or from products leads to the same equilibrium mixture."
+    },
+    {
+      "q": "For H2 + I2 ⇌ 2HI, what are the units of Kc?",
+      "options": [
+        "mol/dm3",
+        "dm3/mol",
+        "No units",
+        "mol^2/dm^6"
+      ],
+      "answer": 2,
+      "points": 1,
+      "explanation": "Equal moles on both sides cancel out, so Kc has no units."
+    },
+    {
+      "q": "For 2SO2 + O2 ⇌ 2SO3, Kc is equal to:",
+      "options": [
+        "[SO3] / ([SO2][O2])",
+        "[SO2]^2[O2] / [SO3]^2",
+        "[SO3]^2 / ([SO2][O2])",
+        "[SO3]^2 / ([SO2]^2[O2])"
+      ],
+      "answer": 3,
+      "points": 1,
+      "explanation": "Each concentration is raised to the power of its coefficient."
+    },
+    {
+      "q": "The equilibrium constant for a reaction is 4.0 at 25 degrees Celsius. If the reaction is reversed, the new Kc is:",
+      "options": [
+        "0.25",
+        "4.0",
+        "2.0",
+        "16.0"
+      ],
+      "answer": 0,
+      "points": 1,
+      "explanation": "Reversing a reaction inverts Kc: 1/4.0 = 0.25."
+    },
+    {
+      "q": "If Kc for A + B ⇌ C is 2.0, what is Kc for 2A + 2B ⇌ 2C?",
+      "options": [
+        "4.0",
+        "2.0",
+        "1.0",
+        "8.0"
+      ],
+      "answer": 0,
+      "points": 1,
+      "explanation": "Doubling the equation squares Kc: 2.0^2 = 4.0."
+    },
+    {
+      "q": "For which reaction is Kp equal to Kc?",
+      "options": [
+        "N2 + 3H2 <-> 2NH3",
+        "H2 + I2 <-> 2HI",
+        "PCl5 <-> PCl3 + Cl2",
+        "2SO2 + O2 <-> 2SO3"
+      ],
+      "answer": 1,
+      "points": 1,
+      "explanation": "Kp = Kc when delta n = 0, as in H2 + I2 ⇌ 2HI."
+    },
+    {
+      "q": "If Qc is less than Kc, the reaction will proceed:",
+      "options": [
+        "In the reverse direction",
+        "In the forward direction",
+        "Not at all",
+        "Until Qc becomes zero"
+      ],
+      "answer": 1,
+      "points": 1,
+      "explanation": "Qc < Kc means more products must form to reach equilibrium."
+    },
+    {
+      "q": "For H2 + I2 ⇌ 2HI, removing HI from the mixture will:",
+      "options": [
+        "Shift the equilibrium to the left",
+        "Have no effect",
+        "Shift the equilibrium to the right",
+        "Decrease Kc"
+      ],
+      "answer": 2,
+      "points": 1,
+      "explanation": "Removing a product makes the forward reaction replace it."
+    },
+    {
+      "q": "In the equilibrium Fe3+ + SCN- ⇌ FeSCN2+ (blood-red complex), adding Fe3+ ions will:",
+      "options": [
+        "Lighten the colour",
+        "Deepen the red colour",
+        "Cause no change",
+        "Precipitate FeSCN2+"
+      ],
+      "answer": 1,
+      "points": 1,
+      "explanation": "More FeSCN2+ forms, so the red colour deepens."
+    },
+    {
+      "q": "For N2O4(g) ⇌ 2NO2(g), increasing the pressure will:",
+      "options": [
+        "Favour NO2",
+        "Have no effect",
+        "Favour N2O4",
+        "Increase Kc"
+      ],
+      "answer": 2,
+      "points": 1,
+      "explanation": "Higher pressure favours the side with fewer gas moles."
+    },
+    {
+      "q": "For 2SO2 + O2 ⇌ 2SO3, decreasing the volume (increasing pressure) will:",
+      "options": [
+        "Shift the equilibrium to the right",
+        "Shift the equilibrium to the left",
+        "Have no effect",
+        "Decrease Kc"
+      ],
+      "answer": 0,
+      "points": 1,
+      "explanation": "3 moles become 2 moles, so higher pressure favours SO3."
+    },
+    {
+      "q": "For PCl5(g) ⇌ PCl3(g) + Cl2(g), decreasing the pressure will:",
+      "options": [
+        "Decrease the dissociation of PCl5",
+        "Increase the dissociation of PCl5",
+        "Have no effect",
+        "Increase Kc"
+      ],
+      "answer": 1,
+      "points": 1,
+      "explanation": "Lower pressure favours the side with more gas moles."
+    },
+    {
+      "q": "Adding an inert gas at constant volume to an equilibrium mixture:",
+      "options": [
+        "Shifts the equilibrium to the right",
+        "Has no effect on the position of equilibrium",
+        "Shifts the equilibrium to the left",
+        "Increases Kc"
+      ],
+      "answer": 1,
+      "points": 1,
+      "explanation": "At constant volume the partial pressures do not change."
+    },
+    {
+      "q": "For an endothermic reaction, increasing the temperature:",
+      "options": [
+        "Increases Kc",
+        "Decreases Kc",
+        "Leaves Kc unchanged",
+        "Shifts the equilibrium to the left"
+      ],
+      "answer": 0,
+      "points": 1,
+      "explanation": "Heat favours the endothermic direction, so K increases."
+    },
+    {
+      "q": "For PCl5 ⇌ PCl3 + Cl2, if 1.0 mol of PCl5 is taken and 0.4 mol dissociates, the degree of dissociation is:",
+      "options": [
+        "0.2",
+        "0.6",
+        "0.8",
+        "0.4"
+      ],
+      "answer": 3,
+      "points": 1,
+      "explanation": "Degree of dissociation = moles dissociated / initial moles = 0.4/1.0."
+    },
+    {
+      "q": "The degree of dissociation of N2O4 increases when:",
+      "options": [
+        "The temperature is increased",
+        "The pressure is increased",
+        "NO2 is added",
+        "The volume is decreased"
+      ],
+      "answer": 0,
+      "points": 1,
+      "explanation": "Dissociation of N2O4 is endothermic, so heating favours it."
+    },
+    {
+      "q": "In the dissociation of PCl5, adding Cl2 will:",
+      "options": [
+        "Decrease the dissociation",
+        "Increase the dissociation",
+        "Have no effect",
+        "Increase Kc"
+      ],
+      "answer": 0,
+      "points": 1,
+      "explanation": "Added product shifts the equilibrium back towards PCl5."
+    },
+    {
+      "q": "The catalyst used in the Haber process is:",
+      "options": [
+        "Vanadium pentoxide",
+        "Platinum",
+        "Nickel",
+        "Iron"
+      ],
+      "answer": 3,
+      "points": 1,
+      "explanation": "Finely divided iron catalyses the Haber process."
+    },
+    {
+      "q": "The conditions that favour the highest yield of ammonia in the Haber process are:",
+      "options": [
+        "High temperature and low pressure",
+        "Low temperature and high pressure",
+        "High temperature and high pressure",
+        "Low temperature and low pressure"
+      ],
+      "answer": 1,
+      "points": 1,
+      "explanation": "The reaction is exothermic with fewer product moles, so low T and high P favour NH3."
+    },
+    {
+      "q": "In the Haber process, the unreacted nitrogen and hydrogen are:",
+      "options": [
+        "Discarded",
+        "Burned",
+        "Recycled",
+        "Liquefied"
+      ],
+      "answer": 2,
+      "points": 1,
+      "explanation": "Unreacted gases are separated from NH3 and fed back into the reactor."
+    },
+    {
+      "q": "In the Contact process, the conversion of SO2 to SO3 is favoured by:",
+      "options": [
+        "High temperature and low pressure",
+        "Low temperature and high pressure",
+        "High temperature and high pressure",
+        "Low temperature and low pressure"
+      ],
+      "answer": 1,
+      "points": 1,
+      "explanation": "The reaction is exothermic with fewer product moles."
+    },
+    {
+      "q": "At equilibrium, [N2] = 0.5 mol/dm3, [H2] = 1.5 mol/dm3 and [NH3] = 0.5 mol/dm3 for N2 + 3H2 ⇌ 2NH3. What is Kc?",
+      "options": [
+        "0.5",
+        "1.48",
+        "0.074",
+        "0.148"
+      ],
+      "answer": 3,
+      "points": 1,
+      "explanation": "Kc = 0.5^2 / (0.5 x 1.5^3) = 0.25 / 1.6875 = 0.148."
+    },
+    {
+      "q": "For H2 + I2 ⇌ 2HI, at equilibrium [H2] = [I2] = 0.1 mol/dm3 and [HI] = 0.8 mol/dm3. What is Kc?",
+      "options": [
+        "8",
+        "0.64",
+        "64",
+        "6.4"
+      ],
+      "answer": 2,
+      "points": 1,
+      "explanation": "Kc = 0.8^2 / (0.1 x 0.1) = 0.64 / 0.01 = 64."
+    },
+    {
+      "q": "For 2NO2 ⇌ N2O4, Kc = 4.0. If [NO2] = 0.5 mol/dm3 at equilibrium, what is [N2O4]?",
+      "options": [
+        "0.5 mol/dm3",
+        "1.0 mol/dm3",
+        "2.0 mol/dm3",
+        "4.0 mol/dm3"
+      ],
+      "answer": 1,
+      "points": 1,
+      "explanation": "[N2O4] = Kc x [NO2]^2 = 4.0 x 0.25 = 1.0 mol/dm3."
+    },
+    {
+      "q": "Kp = 0.5 for a reaction with delta n = -1 at 300 K. What is Kc? (R = 0.0821 dm3 atm / mol K)",
+      "options": [
+        "0.02",
+        "12.3",
+        "0.5",
+        "24.6"
+      ],
+      "answer": 1,
+      "points": 1,
+      "explanation": "Kc = Kp / (RT)^delta n = 0.5 x (0.0821 x 300) = 0.5 x 24.63 = 12.3."
+    },
+    {
+      "q": "For PCl5 ⇌ PCl3 + Cl2 in a 1 dm3 vessel, 1.0 mol of PCl5 is taken and 0.2 mol dissociates at equilibrium. What is Kc?",
+      "options": [
+        "0.05 mol/dm3",
+        "0.25 mol/dm3",
+        "0.5 mol/dm3",
+        "0.04 mol/dm3"
+      ],
+      "answer": 0,
+      "points": 1,
+      "explanation": "Kc = (0.2 x 0.2) / 0.8 = 0.05 mol/dm3."
+    },
+    {
+      "q": "Which of the following is a homogeneous equilibrium?",
+      "options": [
+        "CaCO3(s) <-> CaO(s) + CO2(g)",
+        "C(s) + O2(g) <-> CO2(g)",
+        "H2(g) + I2(g) <-> 2HI(g)",
+        "Zn(s) + Cu2+ <-> Zn2+ + Cu(s)"
+      ],
+      "answer": 2,
+      "points": 1,
+      "explanation": "All species are in the same (gas) phase."
+    },
+    {
+      "q": "In the decomposition of CaCO3(s), the equilibrium constant Kp is equal to:",
+      "options": [
+        "The partial pressure of CO2",
+        "[CaO][CO2]/[CaCO3]",
+        "[CO2]/[CaO]",
+        "1/[CO2]"
+      ],
+      "answer": 0,
+      "points": 1,
+      "explanation": "Solids are omitted, so Kp = pCO2."
+    },
+    {
+      "q": "The equilibrium 2NO2(g) ⇌ N2O4(g) is exothermic in the forward direction. Cooling the mixture will:",
+      "options": [
+        "Darken the colour (more NO2)",
+        "Cause no colour change",
+        "Increase Kc and darken the colour",
+        "Lighten the colour (more N2O4)"
+      ],
+      "answer": 3,
+      "points": 1,
+      "explanation": "Cooling favours the forward reaction; brown NO2 converts to colourless N2O4."
+    }
+  ]
+}
